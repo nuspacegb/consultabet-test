@@ -1,8 +1,8 @@
 {
  "gerado_em": "2026-12-08",
  "resumo": {
-  "ok": 269,
-  "incerto": 49,
+  "ok": 271,
+  "incerto": 47,
   "fora": 7
  },
  "links": {
@@ -23,14 +23,14 @@
   "http://www.crbiodigital.com.br/portal": {
    "estado": "fora",
    "codigo": "dns",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "http://www.crea-mg.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -44,7 +44,7 @@
   "http://www.crea-rs.org.br/site/": {
    "estado": "fora",
    "codigo": 504,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -65,7 +65,7 @@
   "http://www.creaap.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 5,
+   "falhas_seguidas": 6,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-02"
   },
@@ -86,14 +86,14 @@
   "http://www.crearo.org.br/": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 22,
+   "falhas_seguidas": 23,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-11-14"
   },
   "http://www.creasp.org.br/": {
    "estado": "fora",
    "codigo": 500,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -107,14 +107,14 @@
   "http://www.cress-es.org.br/": {
    "estado": "fora",
    "codigo": 500,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://aj.sigeo.jt.jus.br/aj2/internetaberto/consultapublicanomeacoes.jsf": {
    "estado": "incerto",
    "codigo": 404,
-   "falhas_seguidas": 1,
+   "falhas_seguidas": 2,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-06"
   },
@@ -198,7 +198,7 @@
   "https://caubr.gov.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -233,7 +233,7 @@
   "https://cfbio.com.br/SPW/consultanacional/cadastro_cfbio_simplificado.aspx": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -345,7 +345,7 @@
   "https://conferp.org.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 23,
+   "falhas_seguidas": 24,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-11-13"
   },
@@ -485,14 +485,14 @@
   "https://coren-rj.org.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://coren-se.gov.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -520,7 +520,7 @@
   "https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=ConsultarCertidaoSimples": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -772,28 +772,28 @@
   "https://crcto.org.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 17,
+   "falhas_seguidas": 18,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-11-19"
   },
   "https://crea-ac.sitac.com.br/app/view/sight/externo?form=PesquisarProfissionalEmpresa": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://crea-al.sitac.com.br/app/view/sight/externo?form=PesquisarProfissionalEmpresa": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://crea-am.sitac.com.br/app/view/sight/externo?form=PesquisarProfissionalEmpresa": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -898,23 +898,23 @@
   "https://crecies.gov.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://crecies.gov.br/profissional-regularizado": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://crecigo.gov.br": {
-   "estado": "incerto",
-   "codigo": "timeout",
-   "falhas_seguidas": 1,
+   "estado": "ok",
+   "codigo": 200,
+   "falhas_seguidas": 0,
    "verificado_em": "2026-12-08",
-   "ultimo_ok": "2026-12-06"
+   "ultimo_ok": "2026-12-08"
   },
   "https://crecimg.spiderware.com.br/spw/consultacadastral/TelaConsultaPublicaCompleta.aspx": {
    "estado": "ok",
@@ -926,7 +926,7 @@
   "https://crecipr.gov.br": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1052,7 +1052,7 @@
   "https://crefito18.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1253,23 +1253,23 @@
    "ultimo_ok": "2026-12-08"
   },
   "https://cress-ro.implanta.net.br/servicosonline/Publico/ConsultaInscritos": {
-   "estado": "incerto",
-   "codigo": "timeout",
-   "falhas_seguidas": 5,
+   "estado": "ok",
+   "codigo": 200,
+   "falhas_seguidas": 0,
    "verificado_em": "2026-12-08",
-   "ultimo_ok": "2026-12-02"
+   "ultimo_ok": "2026-12-08"
   },
   "https://cress-rr.implanta.net.br/servicosonline/Publico/ConsultaInscritos": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 2,
+   "falhas_seguidas": 3,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-05"
   },
   "https://cress-rs.implanta.net.br/servicosonline/Publico/ConsultaInscritos": {
-   "estado": "ok",
-   "codigo": 200,
-   "falhas_seguidas": 0,
+   "estado": "incerto",
+   "codigo": "timeout",
+   "falhas_seguidas": 1,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-08"
   },
@@ -1311,7 +1311,7 @@
   "https://cress-sp.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1360,7 +1360,7 @@
   "https://dfe-portal.svrs.rs.gov.br/NFE/CCC": {
    "estado": "fora",
    "codigo": 400,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1423,14 +1423,14 @@
   "https://portal.coren-sp.gov.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 5,
+   "falhas_seguidas": 6,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-02"
   },
   "https://portal.crea-sc.org.br/": {
-   "estado": "ok",
-   "codigo": 200,
-   "falhas_seguidas": 0,
+   "estado": "incerto",
+   "codigo": 403,
+   "falhas_seguidas": 1,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-08"
   },
@@ -1451,21 +1451,21 @@
   "https://servicos-es.coren-sp.gov.br/consulta-de-profissionais/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 5,
+   "falhas_seguidas": 6,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-02"
   },
   "https://servicos-sc.coren-sp.gov.br/consulta-de-profissionais/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 5,
+   "falhas_seguidas": 6,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-02"
   },
   "https://servicos.coren-sp.gov.br/consulta-de-profissionais/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 5,
+   "falhas_seguidas": 6,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-02"
   },
@@ -1507,7 +1507,7 @@
   "https://servicos.sinceti.net.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1591,7 +1591,7 @@
   "https://webserver.crcrj.org.br/spw/": {
    "estado": "fora",
    "codigo": 500,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1619,7 +1619,7 @@
   "https://www.cfess.org.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1675,7 +1675,7 @@
   "https://www.cofecon.org.br": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1745,21 +1745,21 @@
   "https://www.coren-ba.gov.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.coren-ce.org.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.coren-df.gov.br/site/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1808,14 +1808,14 @@
   "https://www.corenac.gov.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.corenam.gov.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1829,28 +1829,28 @@
   "https://www.corenmg.gov.br/": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.corenms.gov.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.corenpa.org.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.corenpb.gov.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1871,14 +1871,14 @@
   "https://www.corensc.gov.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 4,
+   "falhas_seguidas": 5,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-12-03"
   },
   "https://www.corentocantins.org.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1927,7 +1927,7 @@
   "https://www.crea-am.org.br/src/site/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -1948,14 +1948,14 @@
   "https://www.crea-pr.org.br/portaldeservicos/consultar-empresas-registradas/": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 16,
+   "falhas_seguidas": 17,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-11-20"
   },
   "https://www.crea-pr.org.br/ws/": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 16,
+   "falhas_seguidas": 17,
    "verificado_em": "2026-12-08",
    "ultimo_ok": "2026-11-20"
   },
@@ -1969,14 +1969,14 @@
   "https://www.creaba.org.br/": {
    "estado": "incerto",
    "codigo": "timeout",
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
   "https://www.creadf.org.br/": {
    "estado": "incerto",
    "codigo": "ssl",
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -2009,18 +2009,18 @@
    "ultimo_ok": "2026-12-08"
   },
   "https://www.creasp.org.br/servico/consulta-publica-de-registrados/": {
-   "estado": "incerto",
-   "codigo": 403,
-   "falhas_seguidas": 24,
+   "estado": "ok",
+   "codigo": 200,
+   "falhas_seguidas": 0,
    "verificado_em": "2026-12-08",
-   "ultimo_ok": ""
+   "ultimo_ok": "2026-12-08"
   },
   "https://www.creci-rj.gov.br": {
-   "estado": "incerto",
-   "codigo": "timeout",
-   "falhas_seguidas": 1,
+   "estado": "ok",
+   "codigo": 200,
+   "falhas_seguidas": 0,
    "verificado_em": "2026-12-08",
-   "ultimo_ok": "2026-12-06"
+   "ultimo_ok": "2026-12-08"
   },
   "https://www.creci-sc.gov.br": {
    "estado": "ok",
@@ -2130,7 +2130,7 @@
   "https://www.crefito5.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -2186,7 +2186,7 @@
   "https://www.cressrj.org.br/": {
    "estado": "incerto",
    "codigo": 403,
-   "falhas_seguidas": 24,
+   "falhas_seguidas": 25,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
@@ -2249,7 +2249,7 @@
   "https://www.incorpnet.com.br/appincorpnet2_corenmt/incorpnet.dll/controller?pagina=pub_mvcLocalizarCadastro.htm": {
    "estado": "fora",
    "codigo": 503,
-   "falhas_seguidas": 26,
+   "falhas_seguidas": 27,
    "verificado_em": "2026-12-08",
    "ultimo_ok": ""
   },
