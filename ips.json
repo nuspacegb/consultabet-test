@@ -1,14 +1,14 @@
 {
   "meta": {
     "fonte": "https://dadosabertos.bcb.gov.br/dataset/dados-cadastrais-de-entidades-autorizadas",
-    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='11/25/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
-    "data_base": "2026-11-25",
-    "verificado_em": "25/11/2026 17:39",
-    "verificado_em_iso": "2026-11-25T17:39:19-03:00",
+    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='12/12/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
+    "data_base": "2026-12-12",
+    "verificado_em": "12/12/2026 01:30",
+    "verificado_em_iso": "2026-12-12T01:30:05-03:00",
     "total": 213,
     "por_status": {
-      "autorizada": 194,
-      "cancelada": 14,
+      "autorizada": 193,
+      "cancelada": 15,
       "autorizada_sem_atividade": 5
     },
     "escopo": "Apenas Instituições de Pagamento supervisionadas pelo BCB"
@@ -262,7 +262,7 @@
       "codigo_bacen": "Z9299023"
     },
     {
-      "cnpj": "20.308.187/0012-55",
+      "cnpj": "20.308.187/0001-00",
       "cnpj_raiz": "20308187",
       "razao_social": "AVANCARD PROVER INSTITUIÇÃO DE PAGAMENTO LTDA",
       "nomes": "AVANCARD PROVER IP LTDA, AVANCARD",
@@ -444,7 +444,7 @@
       "codigo_bacen": "Z9243478"
     },
     {
-      "cnpj": "03.130.170/0008-55",
+      "cnpj": "03.130.170/0001-89",
       "cnpj_raiz": "03130170",
       "razao_social": "BRASIL CARD INSTITUIÇÃO DE PAGAMENTOS LTDA",
       "nomes": "BRASIL CARD IP LTDA, BRASIL CARD",
@@ -533,6 +533,19 @@
       "municipio": "São Paulo",
       "uf": "São Paulo",
       "codigo_bacen": "Z9202348"
+    },
+    {
+      "cnpj": "32.356.381/0001-32",
+      "cnpj_raiz": "32356381",
+      "razao_social": "CAIXA CARTÕES INSTITUIÇÃO DE PAGAMENTO S.A.",
+      "nomes": "CAIXA CARTÕES S.A, CCIP",
+      "tipo": "Instituição de Pagamento",
+      "natureza_juridica": "Sociedade Anônima de Capital Fechado",
+      "situacao": "Autorizada sem Atividade",
+      "status": "autorizada_sem_atividade",
+      "municipio": "Brasília",
+      "uf": "Distrito Federal",
+      "codigo_bacen": "Z9137236"
     },
     {
       "cnpj": "08.611.734/0001-19",
@@ -628,10 +641,10 @@
     {
       "cnpj": "18.189.547/0001-42",
       "cnpj_raiz": "18189547",
-      "razao_social": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA",
-      "nomes": "CLOUDWALK IP LTDA",
+      "razao_social": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVIÇOS S.A.",
+      "nomes": "CLOUDWALK IP S.A.",
       "tipo": "Instituição de Pagamento",
-      "natureza_juridica": "Sociedade Empresária Limitada",
+      "natureza_juridica": "Sociedade Anônima de Capital Fechado",
       "situacao": "Autorizada em Atividade",
       "status": "autorizada",
       "municipio": "São Paulo",
@@ -654,12 +667,12 @@
     {
       "cnpj": "12.473.687/0001-61",
       "cnpj_raiz": "12473687",
-      "razao_social": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
-      "nomes": "CONTA PRONTA IP",
+      "razao_social": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "nomes": "CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "tipo": "Instituição de Pagamento",
       "natureza_juridica": "Sociedade Empresária Limitada",
-      "situacao": "Autorizada em Atividade",
-      "status": "autorizada",
+      "situacao": "Em Liquidação Extrajudicial",
+      "status": "cancelada",
       "municipio": "Barueri",
       "uf": "São Paulo",
       "codigo_bacen": "Z9244530"
@@ -691,7 +704,7 @@
       "codigo_bacen": "Z9638836"
     },
     {
-      "cnpj": "05.938.780/0001-39",
+      "cnpj": "05.938.780/0003-09",
       "cnpj_raiz": "05938780",
       "razao_social": "COOPER CARD INSTITUIÇÃO DE PAGAMENTO LTDA.",
       "nomes": "COOPER CARD IP",
@@ -704,7 +717,7 @@
       "codigo_bacen": "Z9187181"
     },
     {
-      "cnpj": "62.895.230/0007-09",
+      "cnpj": "62.895.230/0001-13",
       "cnpj_raiz": "62895230",
       "razao_social": "CREDI-SHOP S/A - INSTITUIÇÃO DE PAGAMENTO",
       "nomes": "CREDI-SHOP S/A - IP, CREDI SHOP S.A.",
@@ -834,19 +847,6 @@
       "codigo_bacen": "Z9403653"
     },
     {
-      "cnpj": "11.414.839/0001-92",
-      "cnpj_raiz": "11414839",
-      "razao_social": "EAGLE INSTITUICAO DE PAGAMENTO LTDA.",
-      "nomes": "EAGLE IP LTDA., EAGLE IP",
-      "tipo": "Instituição de Pagamento",
-      "natureza_juridica": "Sociedade Empresária Limitada",
-      "situacao": "Autorizada em Atividade",
-      "status": "autorizada",
-      "municipio": "Porto Alegre",
-      "uf": "Rio Grande do Sul",
-      "codigo_bacen": "Z9166311"
-    },
-    {
       "cnpj": "21.018.182/0001-06",
       "cnpj_raiz": "21018182",
       "razao_social": "EBANX INSTITUICAO DE PAGAMENTOS LTDA.",
@@ -925,7 +925,7 @@
       "codigo_bacen": "Z9047564"
     },
     {
-      "cnpj": "17.887.874/0002-96",
+      "cnpj": "17.887.874/0001-05",
       "cnpj_raiz": "17887874",
       "razao_social": "ENTREPAY INSTITUICAO DE PAGAMENTO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "nomes": "ENTREPAY IP S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL, ENTREPAY - EM LIQUIDAÇÃO EXTRAJUDICIAL",
@@ -957,8 +957,8 @@
       "nomes": "EXTRATTA IP, EXTRATTA",
       "tipo": "Instituição de Pagamento",
       "natureza_juridica": "Sociedade Empresária Limitada",
-      "situacao": "Autorizada sem Atividade",
-      "status": "autorizada_sem_atividade",
+      "situacao": "Autorizada em Atividade",
+      "status": "autorizada",
       "municipio": "Concórdia",
       "uf": "Santa Catarina",
       "codigo_bacen": "Z9065984"
@@ -1003,7 +1003,7 @@
       "codigo_bacen": "Z9043000"
     },
     {
-      "cnpj": "05.607.266/0001-10",
+      "cnpj": "05.607.266/0002-00",
       "cnpj_raiz": "05607266",
       "razao_social": "FINNET S/A - TECNOLOGIA E INSTITUICAO DE PAGAMENTO",
       "nomes": "FINNET S/A IP",
@@ -1029,7 +1029,7 @@
       "codigo_bacen": "Z9616688"
     },
     {
-      "cnpj": "13.203.354/0002-66",
+      "cnpj": "13.203.354/0001-85",
       "cnpj_raiz": "13203354",
       "razao_social": "FITS INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "FITS IP",
@@ -1055,7 +1055,7 @@
       "codigo_bacen": "Z9215336"
     },
     {
-      "cnpj": "32.223.020/0002-07",
+      "cnpj": "32.223.020/0001-18",
       "cnpj_raiz": "32223020",
       "razao_social": "FLASH TECNOLOGIA E  INSTITUICAO DE PAGAMENTO LTDA",
       "nomes": "FLASH IP LTDA., FLASH APP",
@@ -1198,7 +1198,7 @@
       "codigo_bacen": "Z9095498"
     },
     {
-      "cnpj": "19.468.242/0002-13",
+      "cnpj": "19.468.242/0001-32",
       "cnpj_raiz": "19468242",
       "razao_social": "IFOOD PAGO INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "IFOOD PAGO IP, ZOOP TECNOLOGIA & INSTITUIÇÃO DE PAGAMENTO S.A.",
@@ -1237,7 +1237,7 @@
       "codigo_bacen": "Z9118044"
     },
     {
-      "cnpj": "37.511.258/0002-43",
+      "cnpj": "37.511.258/0001-62",
       "cnpj_raiz": "37511258",
       "razao_social": "INOVANTI INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "INOVANTI IP S.A.",
@@ -1458,19 +1458,6 @@
       "codigo_bacen": "Z9301445"
     },
     {
-      "cnpj": "38.372.267/0001-82",
-      "cnpj_raiz": "38372267",
-      "razao_social": "MAREE INSTITUIÇÃO DE PAGAMENTO LTDA.",
-      "nomes": "MAREE IP LTDA., SHOPEE, SHPP",
-      "tipo": "Instituição de Pagamento",
-      "natureza_juridica": "Sociedade Empresária Limitada",
-      "situacao": "Autorizada em Atividade",
-      "status": "autorizada",
-      "municipio": "São Paulo",
-      "uf": "São Paulo",
-      "codigo_bacen": "Z9156382"
-    },
-    {
       "cnpj": "54.024.532/0001-98",
       "cnpj_raiz": "54024532",
       "razao_social": "MAX INSTITUIÇÃO DE PAGAMENTO LTDA",
@@ -1521,6 +1508,19 @@
       "municipio": "Osasco",
       "uf": "São Paulo",
       "codigo_bacen": "Z9382771"
+    },
+    {
+      "cnpj": "38.372.267/0001-82",
+      "cnpj_raiz": "38372267",
+      "razao_social": "MONEE INSTITUIÇÃO DE PAGAMENTO LTDA.",
+      "nomes": "MONEE IP LTDA., SHOPEE, SHPP",
+      "tipo": "Instituição de Pagamento",
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "situacao": "Autorizada em Atividade",
+      "status": "autorizada",
+      "municipio": "São Paulo",
+      "uf": "São Paulo",
+      "codigo_bacen": "Z9156382"
     },
     {
       "cnpj": "46.505.612/0001-37",
@@ -1679,7 +1679,7 @@
       "codigo_bacen": "Z9262566"
     },
     {
-      "cnpj": "18.236.120/0009-05",
+      "cnpj": "18.236.120/0001-58",
       "cnpj_raiz": "18236120",
       "razao_social": "NU PAGAMENTOS S.A. - INSTITUIÇÃO DE PAGAMENTO",
       "nomes": "NU PAGAMENTOS - IP, NUBANK",
@@ -1874,7 +1874,7 @@
       "codigo_bacen": "Z9111888"
     },
     {
-      "cnpj": "08.561.701/0193-92",
+      "cnpj": "08.561.701/0001-01",
       "cnpj_raiz": "08561701",
       "razao_social": "PAGSEGURO INTERNET INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "PAGSEGURO INTERNET IP S.A., PAGSEGURO",
@@ -2212,7 +2212,7 @@
       "codigo_bacen": "Z9347664"
     },
     {
-      "cnpj": "01.425.787/0110-50",
+      "cnpj": "01.425.787/0001-04",
       "cnpj_raiz": "01425787",
       "razao_social": "REDECARD INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "REDECARD IP",
@@ -2331,8 +2331,8 @@
     {
       "cnpj": "29.759.316/0001-43",
       "cnpj_raiz": "29759316",
-      "razao_social": "SERVNET INSTITUIÇÃO DE PAGAMENTO LTDA.",
-      "nomes": "SERVNET IP LTDA., TOP BANK",
+      "razao_social": "SERVNET INSTITUIÇÃO DE PAGAMENTO LTDA",
+      "nomes": "SERVNET IP LTDA, TOP BANK, SERVNET",
       "tipo": "Instituição de Pagamento",
       "natureza_juridica": "Sociedade Empresária Limitada",
       "situacao": "Autorizada em Atividade",
@@ -2368,7 +2368,7 @@
       "codigo_bacen": "Z9478979"
     },
     {
-      "cnpj": "37.470.405/0002-84",
+      "cnpj": "37.470.405/0001-01",
       "cnpj_raiz": "37470405",
       "razao_social": "SMART SOLUTIONS GROUP INSTITUICAO DE PAGAMENTO LTDA",
       "nomes": "SMART SOLUTIONS GROUP IP LTDA, SMART SOLUTIONS",
@@ -2459,7 +2459,7 @@
       "codigo_bacen": "Z9150179"
     },
     {
-      "cnpj": "16.668.076/0004-72",
+      "cnpj": "16.668.076/0001-20",
       "cnpj_raiz": "16668076",
       "razao_social": "SUMUP INSTITUICAO DE PAGAMENTO BRASIL LTDA",
       "nomes": "SUMUP IP",
@@ -2758,7 +2758,7 @@
       "codigo_bacen": "Z9136900"
     },
     {
-      "cnpj": "26.264.220/0001-16",
+      "cnpj": "26.264.220/0005-40",
       "cnpj_raiz": "26264220",
       "razao_social": "ZERO INSTITUIÇÃO DE PAGAMENTO S.A.",
       "nomes": "ZERO IP, ZRO",
@@ -2766,8 +2766,8 @@
       "natureza_juridica": "Sociedade Anônima de Capital Fechado",
       "situacao": "Autorizada em Atividade",
       "status": "autorizada",
-      "municipio": "Recife",
-      "uf": "Pernambuco",
+      "municipio": "São Paulo",
+      "uf": "São Paulo",
       "codigo_bacen": "Z9258692"
     },
     {
