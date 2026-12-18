@@ -1,14 +1,14 @@
 {
   "meta": {
     "fonte": "https://dadosabertos.bcb.gov.br/dataset/dados-cadastrais-de-entidades-autorizadas",
-    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='12/17/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
-    "data_base": "2026-12-17",
-    "verificado_em": "17/12/2026 14:20",
-    "verificado_em_iso": "2026-12-17T14:20:01-03:00",
+    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='12/18/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
+    "data_base": "2026-12-18",
+    "verificado_em": "18/12/2026 13:55",
+    "verificado_em_iso": "2026-12-18T13:55:47-03:00",
     "total": 213,
     "por_status": {
-      "autorizada": 193,
-      "cancelada": 15,
+      "autorizada": 191,
+      "cancelada": 17,
       "autorizada_sem_atividade": 5
     },
     "escopo": "Apenas Instituições de Pagamento supervisionadas pelo BCB"
@@ -394,12 +394,12 @@
     {
       "cnpj": "16.814.330/0001-50",
       "cnpj_raiz": "16814330",
-      "razao_social": "BK INSTITUIÇÃO DE PAGAMENTO S.A.",
-      "nomes": "BK IP S.A.",
+      "razao_social": "BK INSTITUIÇÃO DE PAGAMENTO S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "nomes": "BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL",
       "tipo": "Instituição de Pagamento",
       "natureza_juridica": "Sociedade Limitada",
-      "situacao": "Autorizada em Atividade",
-      "status": "autorizada",
+      "situacao": "Em Liquidação Extrajudicial",
+      "status": "cancelada",
       "municipio": "Barueri",
       "uf": "São Paulo",
       "codigo_bacen": "Z9215354"
@@ -2348,8 +2348,8 @@
       "nomes": "SILVERLEAF IP",
       "tipo": "Instituição de Pagamento",
       "natureza_juridica": "Sociedade Empresária Limitada",
-      "situacao": "Autorizada em Atividade",
-      "status": "autorizada",
+      "situacao": "Cancelada/Encerrada",
+      "status": "cancelada",
       "municipio": "Barueri",
       "uf": "São Paulo",
       "codigo_bacen": "Z9025694"
