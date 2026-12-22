@@ -756,21 +756,22 @@ footer a:hover { color: var(--roxo); }
 }
 
 /* ---- Destaque: Profissionais liberais (teste) ---- */
-.destaque-lib { display:flex; align-items:center; gap:16px; margin:0 0 18px; padding:16px 18px; text-decoration:none;
-  background:linear-gradient(135deg, var(--roxo-fundo), transparent 70%), var(--surface); border:1px solid var(--line-strong);
+/* Compacto de propósito: as bases (bets/IPs) são o destaque; este é um atalho. */
+.destaque-lib { display:flex; align-items:center; gap:12px; margin:10px 0 18px; padding:9px 14px; text-decoration:none;
+  background:var(--surface); border:1px solid var(--line);
   border-radius:var(--raio); color:var(--text); transition:transform .15s, border-color .15s, box-shadow .15s; }
 .destaque-lib:hover { transform:translateY(-2px); border-color:var(--roxo); box-shadow:var(--sombra-flutua); }
 .destaque-lib:focus-visible { outline:2px solid var(--roxo); outline-offset:3px; }
-.destaque-lib .dl-icone { flex:none; width:48px; height:48px; border-radius:13px; display:grid; place-items:center;
-  background:var(--roxo); color:#fff; }
-.destaque-lib .dl-icone svg { width:26px; height:26px; }
+.destaque-lib .dl-icone { flex:none; width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+  background:var(--roxo-fundo); color:var(--roxo); }
+.destaque-lib .dl-icone svg { width:19px; height:19px; }
 .destaque-lib .dl-texto { flex:1; min-width:0; }
-.destaque-lib .dl-titulo { font-family:var(--fonte-titulo); font-weight:700; font-size:19px; letter-spacing:.02em; line-height:1.15; }
-.destaque-lib .dl-sub { font-size:13px; color:var(--text-muted); margin-top:2px; }
+.destaque-lib .dl-titulo { font-family:var(--fonte-titulo); font-weight:700; font-size:16px; letter-spacing:.02em; line-height:1.15; }
+.destaque-lib .dl-sub { display:block; font-size:12px; color:var(--text-muted); margin-top:1px; }
 .destaque-lib .dl-seta { flex:none; font-weight:600; font-size:13px; color:var(--roxo); white-space:nowrap; }
 .destaque-lib .dl-novo { font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:2px 7px; border-radius:999px;
   background:var(--roxo-fundo); color:var(--roxo); border:1px solid var(--line-strong); margin-left:8px; vertical-align:2px; }
-@media (max-width:560px) { .destaque-lib .dl-seta { display:none; } }
+@media (max-width:560px) { .destaque-lib .dl-seta, .destaque-lib .dl-sub { display:none; } }
 </style>
 </head>
 
@@ -814,18 +815,6 @@ footer a:hover { color: var(--roxo); }
       <p id="heroTexto"></p>
     </section>
 
-
-    <a class="destaque-lib" href="conselhos.html" id="linkConselhos">
-      <span class="dl-icone" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 11a3 3 0 100-6M18 20a5 5 0 00-3-4.500"/></svg>
-      </span>
-      <span class="dl-texto">
-        <span class="dl-titulo">Consultar profissional liberal <span class="dl-novo">teste</span></span>
-        <span class="dl-sub" style="display:block">Médicos, dentistas, advogados, assistentes sociais e outros: abra a consulta oficial do conselho.</span>
-      </span>
-      <span class="dl-seta">Abrir →</span>
-    </a>
-
     <!-- Em qual base estou procurando -->
     <div class="seletor" role="tablist" aria-label="Escolha a base a consultar">
       <button class="seletor-item" id="aba-bets" role="tab" aria-selected="true" data-modulo="bets">
@@ -837,6 +826,18 @@ footer a:hover { color: var(--roxo); }
         <span class="seletor-meta"><b id="conta-ips">—</b> na base · Banco Central</span>
       </button>
     </div>
+
+    <!-- Atalho para as consultas de profissionais liberais (discreto, abaixo das bases principais) -->
+    <a class="destaque-lib" href="conselhos.html" id="linkConselhos">
+      <span class="dl-icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 11a3 3 0 100-6M18 20a5 5 0 00-3-4.500"/></svg>
+      </span>
+      <span class="dl-texto">
+        <span class="dl-titulo">Consultar profissional liberal <span class="dl-novo">teste</span></span>
+        <span class="dl-sub">Médicos, dentistas, advogados e outros: consulta oficial do conselho.</span>
+      </span>
+      <span class="dl-seta">Abrir →</span>
+    </a>
 
     <label for="campoBusca" class="sr-only">Buscar por nome, marca ou CNPJ</label>
     <div class="caixa-busca">
@@ -2247,5 +2248,6 @@ document.addEventListener('keydown', e => {
 })();
 </script>
 <script>document.getElementById("linkConselhos").addEventListener("click",()=>{try{gtag("event","abrir_conselhos")}catch(_){}});</script>
+<script src="festivo.js" defer></script>
 </body>
 </html>
