@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gerado_em": "2026-11-12",
+  "gerado_em": "2026-12-22",
   "aviso": "Rascunho em teste: links nem todos verificados."
  },
  "grupos_regionais": {
@@ -1289,9 +1289,9 @@
     ],
     "estados": "Pará",
     "site": "https://www.corenpa.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Link de consulta não achado"
+    "consulta": "https://consultapublica.cofen.gov.br/coren-pa/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-PB",
@@ -1300,9 +1300,9 @@
     ],
     "estados": "Paraíba",
     "site": "https://www.corenpb.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Link de consulta não achado"
+    "consulta": "https://consultapublica.cofen.gov.br/coren-pb/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-PR",
@@ -1344,9 +1344,9 @@
     ],
     "estados": "Rio de Janeiro",
     "site": "https://coren-rj.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Portal de serviços citado em busca: https://servicos.coren-rj.org.br/"
+    "consulta": "https://consultapublica.cofen.gov.br/coren-rj/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-RN",
@@ -1355,9 +1355,9 @@
     ],
     "estados": "Rio Grande do Norte",
     "site": "https://www.coren.rn.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://consultapublica.cofen.gov.br/coren-rn/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-RS",
@@ -1366,9 +1366,9 @@
     ],
     "estados": "Rio Grande do Sul",
     "site": "https://www.portalcoren-rs.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Home tem 'Consulta de inscritos'; URL não obtida"
+    "consulta": "https://consultapublica.cofen.gov.br/coren-rs/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-RO",
@@ -1388,9 +1388,9 @@
     ],
     "estados": "Roraima",
     "site": "https://www.corenrr.com.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://consultapublica.cofen.gov.br/coren-rr/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-SC",
@@ -1421,9 +1421,9 @@
     ],
     "estados": "Sergipe",
     "site": "https://coren-se.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://consultapublica.cofen.gov.br/coren-se/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    },
    {
     "nome": "COREN-TO",
@@ -1432,9 +1432,9 @@
     ],
     "estados": "Tocantins",
     "site": "https://www.corentocantins.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://consultapublica.cofen.gov.br/coren-to/consulta-profissional",
+    "verificacao": "Aberto",
+    "obs": "Consulta por CPF, com captcha (portal do COFEN)"
    }
   ],
   "CREFITO": [
@@ -1446,9 +1446,9 @@
     ],
     "estados": "Pernambuco, Alagoas",
     "site": "https://www.crefito1.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-01.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação; cobre PE e AL"
    },
    {
     "nome": "CREFITO-2",
@@ -1457,9 +1457,9 @@
     ],
     "estados": "Rio de Janeiro",
     "site": "https://crefito2.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-02.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-3",
@@ -1489,10 +1489,10 @@
      "RS"
     ],
     "estados": "Rio Grande do Sul",
-    "site": "https://www.crefito5.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "ATENÇÃO: crefito5.org.br (sem www) abriu uma loja de escovas; confirmar o domínio correto"
+    "site": "",
+    "consulta": "https://crefito-05.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação. Site oficial omitido de propósito: o domínio crefito5.org.br apontou para uma loja falsa"
    },
    {
     "nome": "CREFITO-6",
@@ -1501,9 +1501,9 @@
     ],
     "estados": "Ceará",
     "site": "https://www.crefito6.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-06.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-7",
@@ -1512,9 +1512,9 @@
     ],
     "estados": "Bahia",
     "site": "https://crefito7.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-07.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-8",
@@ -1556,9 +1556,9 @@
     ],
     "estados": "Distrito Federal",
     "site": "https://crefito11.gov.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-11.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-12",
@@ -1624,9 +1624,9 @@
     ],
     "estados": "Sergipe",
     "site": "https://crefito17.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Home só tem consulta de especialista"
+    "consulta": "https://crefito-17.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-18",
@@ -1636,9 +1636,9 @@
     ],
     "estados": "Rondônia, Acre",
     "site": "https://crefito18.org.br/",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": ""
+    "consulta": "https://crefito-18.implanta.net.br/servicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    },
    {
     "nome": "CREFITO-19",
@@ -1680,10 +1680,10 @@
      "RN"
     ],
     "estados": "Rio Grande do Norte",
-    "site": "",
+    "site": "https://crefito22.org.br/",
     "consulta": "",
     "verificacao": "Não verificado",
-    "obs": "Em instalação; só notícia do COFFITO (https://www.coffito.gov.br/nsite/?p=41335)"
+    "obs": "Consulta não confirmada (portal implanta deu timeout)"
    }
   ],
   "CRECI": [
@@ -1774,6 +1774,116 @@
     "consulta": "https://crecies.gov.br/profissional-regularizado",
     "verificacao": "Aberto",
     "obs": "Página só orienta"
+   },
+   {
+    "nome": "CRECI-AC",
+    "ufs": [
+     "AC"
+    ],
+    "estados": "Acre",
+    "site": "https://www.creciac.gov.br",
+    "consulta": "https://www.creciac.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Visto",
+    "obs": "Link lido na home oficial"
+   },
+   {
+    "nome": "CRECI-AL",
+    "ufs": [
+     "AL"
+    ],
+    "estados": "Alagoas",
+    "site": "https://creci-al.gov.br/novo/",
+    "consulta": "https://creci-al.gov.br/novo/consultar-corretor",
+    "verificacao": "Visto",
+    "obs": "Menu 'Consultar Profissional' da home"
+   },
+   {
+    "nome": "CRECI-AM",
+    "ufs": [
+     "AM"
+    ],
+    "estados": "Amazonas",
+    "site": "https://portal.creci-am.gov.br",
+    "consulta": "https://www.creciam.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Visto",
+    "obs": "Card 'Pesquisar Corretores' da home"
+   },
+   {
+    "nome": "CRECI-BA",
+    "ufs": [
+     "BA"
+    ],
+    "estados": "Bahia",
+    "site": "https://www.creciba.gov.br",
+    "consulta": "https://www.creciba.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Visto",
+    "obs": "Banner do 'Acesso Rápido' da home"
+   },
+   {
+    "nome": "CRECI-CE",
+    "ufs": [
+     "CE"
+    ],
+    "estados": "Ceará",
+    "site": "https://www.creci-ce.gov.br",
+    "consulta": "https://www.crecice.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Visto",
+    "obs": "'Consulta de Corretores' na home"
+   },
+   {
+    "nome": "CRECI-MA",
+    "ufs": [
+     "MA"
+    ],
+    "estados": "Maranhão",
+    "site": "https://www.crecima.gov.br",
+    "consulta": "https://www.crecima.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Aberto",
+    "obs": "Link na página oficial 'Buscar por Corretor'"
+   },
+   {
+    "nome": "CRECI-PB",
+    "ufs": [
+     "PB"
+    ],
+    "estados": "Paraíba",
+    "site": "https://creci-pb.gov.br",
+    "consulta": "https://www.crecipb.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Aberto",
+    "obs": "Link na página oficial 'Pesquisa de Corretores Credenciados'"
+   },
+   {
+    "nome": "CRECI-PE",
+    "ufs": [
+     "PE"
+    ],
+    "estados": "Pernambuco",
+    "site": "https://www.crecipe.gov.br",
+    "consulta": "https://www.crecipe.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Aberto",
+    "obs": "Formulário aberto, sem captcha"
+   },
+   {
+    "nome": "CRECI-PA",
+    "ufs": [
+     "PA"
+    ],
+    "estados": "Pará",
+    "site": "https://creci-pa.gov.br",
+    "consulta": "https://www.crecipa.conselho.net.br/form_pesquisa_cadastro_geral_site.php",
+    "verificacao": "Visto",
+    "obs": "'Corretores/Imobiliárias' na home"
+   },
+   {
+    "nome": "CRECI-RS",
+    "ufs": [
+     "RS"
+    ],
+    "estados": "Rio Grande do Sul",
+    "site": "https://creci-rs.gov.br/",
+    "consulta": "",
+    "verificacao": "Visto",
+    "obs": "Home tem 'Consulta de Corretores'; URL exata não obtida"
    },
    {
     "nome": "CRECI-MT",
@@ -2379,10 +2489,10 @@
      "SP"
     ],
     "estados": "São Paulo",
-    "site": "https://crcsp.org.br",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Consulta pública não encontrada (só área logada)"
+    "site": "https://www.crcsp.org.br/",
+    "consulta": "https://online.crcsp.org.br/visitantes/registro/consulta_registro.aspx",
+    "verificacao": "Visto",
+    "obs": "Consulta de profissionais por nº de registro ou nome; visto em busca, ainda não aberto"
    },
    {
     "nome": "CRC-TO",
@@ -2789,9 +2899,9 @@
     ],
     "estados": "Rio de Janeiro, Espírito Santo",
     "site": "",
-    "consulta": "",
-    "verificacao": "Não verificado",
-    "obs": "Site do CRBM-7 não confirmado; use a consulta nacional do CFBM"
+    "consulta": "https://crbm-07.implanta.net.br/ServicosOnline/Publico/ConsultaInscritos",
+    "verificacao": "Aberto",
+    "obs": "Exige e-mail com código de verificação"
    }
   ]
  }
