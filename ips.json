@@ -1,10 +1,10 @@
 {
   "meta": {
     "fonte": "https://dadosabertos.bcb.gov.br/dataset/dados-cadastrais-de-entidades-autorizadas",
-    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='12/30/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
-    "data_base": "2026-12-30",
-    "verificado_em": "30/12/2026 20:13",
-    "verificado_em_iso": "2026-12-30T20:13:41-03:00",
+    "api": "https://olinda.bcb.gov.br/olinda/servico/BcBase/versao/v2/odata/EntidadesSupervisionadas(dataBase=@dataBase)?@dataBase='12/31/2026'&$format=json&$top=5000&$filter=descricaoTipoEntidadeSupervisionada%20eq%20'Institui%C3%A7%C3%A3o%20de%20Pagamento'",
+    "data_base": "2026-12-31",
+    "verificado_em": "31/12/2026 16:00",
+    "verificado_em_iso": "2026-12-31T16:00:42-03:00",
     "total": 213,
     "por_status": {
       "autorizada": 191,
@@ -400,7 +400,7 @@
       "natureza_juridica": "Sociedade Limitada",
       "situacao": "Em Liquidação Extrajudicial",
       "status": "cancelada",
-      "municipio": "Barueri",
+      "municipio": "Ribeirão Preto",
       "uf": "São Paulo",
       "codigo_bacen": "Z9215354"
     },
